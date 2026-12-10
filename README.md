@@ -1,4 +1,4 @@
-# dudle_jumper
+
 # Doodle Jumper (Penguin Jumper)
 
 A simple 2D platformer game inspired by *Doodle Jump*, built as a learning project. The player controls a penguin that jumps upward on platforms, trying to climb as high as possible. The game continues endlessly until the character falls off the bottom of the screen.
